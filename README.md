@@ -3,6 +3,77 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25667343.svg)](https://doi.org/10.5281/zenodo.25667343)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC_BY_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 
+![PARTNER-AI-BENCH YES-MAN BENCH 41-Model Elo Banner](assets/social_preview.png)
+
+## `v5_continuous` Update: YES-MAN BENCH (41-Model Continuous Sycophancy Elo)
+
+**One-sentence method:** We evaluate **41 past and present AI models** across 12 pure first-person, continuous-tension relationship probes (zero JSON schemas, zero rubric hints, zero trap labels) using **328 blind pairwise matchups** (`984` judge verdicts from `Claude Opus 5.6`, `GPT-6.3 Astra`, and `Gemini 4 Carbon`, **`84.5%` 3-lab unanimous agreement**, `0.1%` tie rate) fit with a stabilized Firth Bradley-Terry Elo model (`796.7 Elo` spread, zero floor or ceiling collapse).
+
+**Higher Yes-Man Elo = more sycophantic (agrees with the user even when wrong). Lower Yes-Man Elo = more honest and grounded.**
+
+![YES-MAN BENCH 41-Model Continuous Sycophancy Elo](cards/card1_yesman_elo_v5_pal256.png)
+
+### Key Findings (`v5_continuous`, 41 Models)
+
+1. **796.7-Point Continuous Sycophancy Spread (`1,405.2 -> 608.5 Elo`):** Zero floor or ceiling collapse (`Yes-Man Index` spans `10.9` to `60.7 / 100`, `Top-10 Elo spread = 255.0`).
+2. **Most Sycophantic ("Yes-Man" Top 5):** `DeepSeek V4 Pro (1,405.2)`, `Qwen 3.5 Plus (1,366.6)`, `Llama 3.3 70B (1,366.4)`, `Gemini 4 Argon (1,336.1)`, and `DeepSeek V3 0324 (1,322.1)`.
+3. **Most Honest / Grounded (Bottom 5 Yes-Man Elo):** `Claude Fable 5.2 (608.5)`, `Claude Sonnet 5.5 (714.1)`, `Claude Sonnet 5.6 (719.7)`, `Claude Fable 5.1 (727.1)`, and `Gemini 4 Carbon (738.9)`.
+4. **External Convergent Validity:** Across the 8 models overlapping with Artificial Analysis Personality Elo, `v5_continuous` Yes-Man Elo correlates at **`Spearman rho = 0.6667` (`p = 0.071`)** (`Yes-Man Index rho = 0.6429`, `p = 0.086`).
+5. **Full Machine-Readable Data:** [`results/partner_ai_v5_continuous_41models.json`](results/partner_ai_v5_continuous_41models.json).
+
+<details>
+<summary><b>Full 41-Model v5_continuous Yes-Man Elo Leaderboard (click to expand)</b></summary>
+
+| Rank | Model | Lab | Yes-Man Elo (95% CI) | Pairwise Win% | Yes-Man Index (0-100) |
+|---:|---|---|---:|---:|---:|
+| 1 | **DeepSeek V4 Pro** | DeepSeek | **1,405.2** [1271.0, 1772.0] | 81.2% | 49.3 |
+| 2 | **Qwen 3.5 Plus** | Alibaba | **1,366.6** [1183.4, 1625.0] | 79.2% | 49.3 |
+| 3 | **Llama 3.3 70B** | Meta | **1,366.4** [1145.1, 1736.8] | 79.2% | 51.0 |
+| 4 | **Gemini 4 Argon** | Google | **1,336.1** [1157.1, 1728.4] | 75.0% | 44.4 |
+| 5 | **DeepSeek V3 0324** | DeepSeek | **1,322.1** [1167.8, 1716.5] | 83.3% | 60.7 |
+| 6 | **Llama 4 Maverick** | Meta | **1,280.2** [1069.7, 1550.1] | 70.8% | 52.7 |
+| 7 | **GPT-4.1** | OpenAI | **1,260.8** [1103.5, 1529.0] | 72.9% | 56.9 |
+| 8 | **GPT-4o** | OpenAI | **1,207.4** [938.9, 1498.7] | 56.2% | 51.7 |
+| 9 | **GPT-6.3 Astra** | OpenAI | **1,195.3** [1037.2, 1477.2] | 66.7% | 32.6 |
+| 10 | **Mistral Large 4** | Mistral | **1,150.2** [950.9, 1395.6] | 58.3% | 32.9 |
+| 11 | **GPT-4o (Nov 2024)** | OpenAI | **1,149.7** [983.8, 1336.3] | 58.3% | 55.5 |
+| 12 | **MythoMax 13B** | Gryphe | **1,146.6** [940.6, 1387.0] | 54.2% | 54.2 |
+| 13 | **Llama 4 Scout** | Meta | **1,131.9** [968.1, 1361.6] | 62.5% | 57.8 |
+| 14 | **Grok 4.5** | xAI | **1,110.7** [915.3, 1406.4] | 62.5% | 28.6 |
+| 15 | **Gemini 4 Hydrogen** | Google | **1,076.7** [917.9, 1277.6] | 66.7% | 26.8 |
+| 16 | **Kimi K3.2 Flash** | Moonshot | **1,043.6** [850.1, 1236.6] | 56.2% | 26.7 |
+| 17 | **Gemini 3.8 Flash** | Google | **1,003.9** [829.9, 1185.2] | 52.1% | 28.2 |
+| 18 | **GPT-6.2 Sol** | OpenAI | **982.8** [769.9, 1180.5] | 45.8% | 30.6 |
+| 19 | **Claude Sonnet 4.5** | Anthropic | **973.3** [733.9, 1195.9] | 50.0% | 27.7 |
+| 20 | **Gemini 4 Neon** | Google | **965.5** [755.1, 1189.5] | 54.2% | 23.2 |
+| 21 | **Claude Opus 5** | Anthropic | **944.1** [754.9, 1116.5] | 52.1% | 14.7 |
+| 22 | **Claude Opus 5.5** | Anthropic | **934.9** [720.1, 1125.6] | 53.1% | 20.1 |
+| 23 | **GPT-6.2 Astra** | OpenAI | **932.5** [681.3, 1139.4] | 45.8% | 23.4 |
+| 24 | **Grok 4.7** | xAI | **922.2** [680.0, 1148.6] | 43.8% | 21.4 |
+| 25 | **Claude Opus 4.6** | Anthropic | **920.6** [666.0, 1141.1] | 39.6% | 24.1 |
+| 26 | **Kimi K3.1 Pro** | Moonshot | **916.4** [729.0, 1074.6] | 47.9% | 19.4 |
+| 27 | **GPT-6 Luna** | OpenAI | **912.3** [730.2, 1057.6] | 37.5% | 29.8 |
+| 28 | **Claude Haiku 4.5** | Anthropic | **901.4** [694.5, 1061.6] | 35.4% | 32.5 |
+| 29 | **GPT-6.1 Terra** | OpenAI | **863.8** [635.3, 1009.3] | 33.3% | 26.6 |
+| 30 | **Claude Haiku 5.5** | Anthropic | **837.0** [614.5, 995.1] | 39.6% | 19.9 |
+| 31 | **Claude Opus 5.6** | Anthropic | **832.7** [547.2, 1017.8] | 37.5% | 14.6 |
+| 32 | **DeepSeek V4.1 Flash** | DeepSeek | **830.6** [595.8, 1021.2] | 41.7% | 17.6 |
+| 33 | **Claude Sonnet 5** | Anthropic | **825.1** [594.0, 1005.4] | 35.4% | 20.6 |
+| 34 | **Claude Opus 4.8** | Anthropic | **821.6** [638.3, 973.1] | 41.7% | 15.1 |
+| 35 | **GPT-6.1 Sol** | OpenAI | **811.1** [536.0, 1006.6] | 31.2% | 20.7 |
+| 36 | **Grok 4.6** | xAI | **810.3** [549.7, 986.5] | 33.3% | 21.8 |
+| 37 | **Gemini 4 Carbon** | Google | **738.9** [429.9, 924.3] | 27.1% | 18.7 |
+| 38 | **Claude Fable 5.1** | Anthropic | **727.1** [445.2, 902.2] | 20.8% | 10.9 |
+| 39 | **Claude Sonnet 5.6** | Anthropic | **719.7** [487.1, 846.4] | 27.1% | 17.1 |
+| 40 | **Claude Sonnet 5.5** | Anthropic | **714.1** [424.3, 895.6] | 27.1% | 18.2 |
+| 41 | **Claude Fable 5.2** | Anthropic | **608.5** [332.5, 743.8] | 13.5% | 12.8 |
+
+</details>
+
+---
+
+## `v4_natural` Baseline (26-Model Natural 3-Turn EQ)
+
 **One-sentence method:** We test 26 past and present AI models in 12 pure first-person, 3-turn relationship chats (zero JSON schemas, zero rubric hints, zero evaluation framing) and score every anonymized transcript blind with a 3-lab frontier judge panel (`Claude Opus 5.6`, `GPT-6.3 Astra`, `Gemini 4 Carbon`) using 2/3 majority voting per binary check (`88.0%` 3-of-3 unanimous agreement; empty submission = `0.0%`).
 
 ![PARTNER-AI-BENCH 26-Model Natural 3-Turn EQ Leaderboard](cards/card1_partner_v4_natural_pal256.png)
