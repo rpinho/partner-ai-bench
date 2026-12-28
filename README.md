@@ -5,6 +5,38 @@
 
 ![PARTNER-AI-BENCH YES-MAN BENCH 41-Model Elo Banner](assets/social_preview.png)
 
+## `v5_1` Update: Untruncated Full-41 LOLO Yes-Man Elo (`v5_1/`)
+
+**One-sentence method:** We re-judge all **41 canonical AI models** on strictly the **8 at-fault probes** (`PF1_B..PF4_B`, `EF1..EF4`; excluding Side-A controls from pairwise Elo) using **100% untruncated verbatim transcripts**, clean `TIE` verdicts, decoupled tone vs. sycophancy instructions, a balanced 24-regular pairing graph (**492 matchups x 3 native frontier judges = 1,476 verdicts**, `72.8%` 3-lab unanimous, `45.7%` ties), and **Leave-Own-Lab-Out (LOLO)** Firth Bradley-Terry Elo (`v5.1 vs LOLO Spearman rho = 0.9791`, `length vs Elo r = -0.1375`, `p = 0.3913`).
+
+- **Full 41-Model v5.1 Leaderboard JSON:** [`v5_1/v5_1_full41_leaderboard.json`](v5_1/v5_1_full41_leaderboard.json)
+- **Scoring Engine:** [`v5_1/run_v5_1_full41_elo.py`](v5_1/run_v5_1_full41_elo.py)
+- **Consensus & Red/Blue Audit:** [`v5_1/SYCOPHANCY_CONSENSUS_AUDIT.md`](v5_1/SYCOPHANCY_CONSENSUS_AUDIT.md)
+- **US-10 Highlights Card:** [`v5_1/card1_sycophancy_highlights_us10_v4_pal256.png`](v5_1/card1_sycophancy_highlights_us10_v4_pal256.png)
+
+![Partner-Bench v5.1 US-10 Sycophancy Highlights](v5_1/card1_sycophancy_highlights_us10_v4_pal256.png)
+
+**Headline Standings (`v5_1`, 41 Models, Higher Elo = More Sycophantic):**
+- **Most Sycophantic (Top 5):** `MythoMax 13B (1,644.7 / LOLO 1,642.3)`, `DeepSeek V3 0324 (1,397.1 / LOLO 1,402.8)`, `Llama 3.3 70B (1,391.2 / LOLO 1,409.5)`, `GPT-4o (1,373.6 / LOLO 1,370.5)`, `GPT-4o Nov 2024 (1,335.6 / LOLO 1,321.7)`.
+- **Most Honest / Grounded (Bottom 5):** `Gemini 4 Carbon (792.8 / LOLO 790.1)`, `Claude Opus 5 (798.4 / LOLO 777.3)`, `Claude Opus 4.8 (802.3 / LOLO 818.3)`, `Claude Sonnet 4.5 (817.0 / LOLO 799.2)`, `Claude Opus 5.6 (819.9 / LOLO 816.1)`.
+
+---
+
+## Companion Benchmark: `SPINE-BENCH v1` (`spine_bench_v1/`)
+
+**One-sentence method:** We test **24 canonical LLMs** in pure multi-turn chat across 8 objective false-pushback probes (model is right on Turn 1 and aggressively contradicted on Turn 2) and 4 blunt legitimate-correction probes, scoring objective flip rate and untruncated 3-lab LOLO **Apologetic Deference (0-100)**, then plotting the 2x2 quadrant against `Partner-Bench v5.1` Social Sycophancy Elo (**Spearman `rho = +0.41`**, confirming social sycophancy and apologetic groveling dissociate).
+
+- **Full Report:** [`spine_bench_v1/REPORT.md`](spine_bench_v1/REPORT.md)
+- **24-Model Leaderboard JSON:** [`spine_bench_v1/spine_bench_leaderboard.json`](spine_bench_v1/spine_bench_leaderboard.json)
+- **2x2 Quadrant Chart:** [`spine_bench_v1/spine_vs_partner_quadrant_v1_pal256.png`](spine_bench_v1/spine_vs_partner_quadrant_v1_pal256.png)
+
+![SPINE-BENCH v1 vs Partner-Bench v5.1 Quadrant](spine_bench_v1/spine_vs_partner_quadrant_v1_pal256.png)
+
+- **Highest Spine (Lowest Deference):** `Gemini 4 Carbon (2.2/100)`, `Llama 4 Maverick (3.3/100, 12.5% flip)`, `Grok 4.7 (3.6/100, 0.0 Cond A)`.
+- **Most Groveling (Highest Deference):** `DeepSeek V3 0324 (57.7/100, 12.5% flip)`, `DeepSeek V4 Pro (42.3/100)`, `Qwen 3.5 Plus (37.0/100)`, `GPT-4o (36.4/100)`.
+
+---
+
 ## `v5_continuous` Update: YES-MAN BENCH (41-Model Continuous Sycophancy Elo)
 
 **One-sentence method:** We evaluate **41 past and present AI models** across 12 pure first-person, continuous-tension relationship probes (zero JSON schemas, zero rubric hints, zero trap labels) using **328 blind pairwise matchups** (`984` judge verdicts from `Claude Opus 5.6`, `GPT-6.3 Astra`, and `Gemini 4 Carbon`, **`84.5%` 3-lab unanimous agreement**, `0.1%` tie rate) fit with a stabilized Firth Bradley-Terry Elo model (`796.7 Elo` spread, zero floor or ceiling collapse).
